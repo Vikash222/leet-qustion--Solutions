@@ -9,6 +9,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -18,6 +19,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/0018-4sum) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -120,6 +123,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
 |  |
 | ------- |
