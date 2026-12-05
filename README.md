@@ -33,10 +33,12 @@
 | [0020-valid-parentheses](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/0022-generate-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vikash222/leet-qustion--Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
